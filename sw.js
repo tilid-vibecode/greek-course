@@ -1,6 +1,6 @@
 /* Хранит всё приложение на устройстве. Версию и список файлов подставляет сборка (vite.config.ts). */
-const CACHE = 'greek-course-90c9b2e5bede';
-const FILES = ["./","./OFL.txt","./gentium-plus-greek-400-normal-sKuwdKZf.woff2","./gentium-plus-greek-ext-400-normal-DID1gzPK.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./index-B1QK1AC3.css","./index-W5qzBKwc.js","./index.html","./manifest.webmanifest"];
+const CACHE = 'greek-course-c084c0aea287';
+const FILES = ["./","./OFL.txt","./gentium-plus-greek-400-normal-sKuwdKZf.woff2","./gentium-plus-greek-ext-400-normal-DID1gzPK.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./index-BIEjU2UJ.js","./index-CY_SXVPH.css","./index.html","./manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   // reload: новая версия не должна собраться из старых файлов в кеше браузера.
